@@ -5,18 +5,12 @@ body.is-home a,body.is-home button{touch-action:manipulation}
 body.is-home .hero{height:calc(100svh - var(--hh));min-height:0;padding-top:12px;padding-bottom:12px}
 body.is-home .hero-in{margin-top:0}
 body.is-home .hero-in .title .l{font-size:min(clamp(3rem,7.8vw,8.4rem),11.5vh)}
-body.is-home .hero-in>.cdbox{margin-top:min(28px,3vh)}
 @media(max-width:900px){
   body.is-home .hero{padding-top:8px;padding-bottom:110px}
 }
 @media(max-height:620px){
   body.is-home .herologo{transform:scale(.7);transform-origin:left top;margin-bottom:-24px}
-  body.is-home .hero-in .cd-grid b{font-size:1.6rem}
-  body.is-home .hero-in .cd-grid div{padding:6px 2px 4px}
 }
-/* Prompt ExtraBold กว้างกว่า Bebas เดิม: กันตัวเลขนับถอยหลังแตกบรรทัด */
-.cd-grid b{white-space:nowrap;word-break:normal;overflow-wrap:normal}
-@media(max-width:600px){body .hero-in .cd-grid b,body.is-home .hero-in .cd-grid b{font-size:clamp(1.7rem,8.4vw,2.2rem)}}
 /* เมาส์ชี้การ์ดสมัคร/ทดลองเล่น: ทั้งการ์ด (รูป + แถบข้อความ) มืดลงพร้อมกัน */
 .rcard{transition:transform .3s var(--ease-out),border-color .3s,box-shadow .3s,filter .3s ease}
 @media(hover:hover) and (pointer:fine){.rcard:hover{filter:brightness(.55)}}

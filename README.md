@@ -15,14 +15,13 @@ idt-levelup/
 │   ├── 04-hero.css         หน้าแรก (hero) และปุ่ม CTA
 │   ├── 05-sections.css     หน้าย่อย: รายละเอียด, กติกา, Q&A, ผังสถานที่, สมัคร
 │   ├── 06-theme.css        ธีมน้ำเงิน/ขาว/เทา (override)
-│   ├── 07-countdown-nav.css  นับถอยหลัง HUD และกรอบเมนู
+│   ├── 07-countdown-nav.css  กรอบเมนูและปุ่มสมัคร
 │   └── 08-responsive.css   การปรับสำหรับมือถือ/แท็บเล็ต
 ├── js/
 │   ├── navigation.js       สลับแท็บ, scroll spy, เมนูมือถือ
 │   ├── accordion.js        การ์ดกติกา/Q&A
 │   ├── effects.js          ประกายไฟพื้นหลัง
 │   ├── share.js            ปุ่มแชร์
-│   ├── countdown.js        นับถอยหลังปิดรับสมัคร
 │   ├── prize-cards.js      การ์ดรางวัล
 │   ├── logo-rotator.js     สลับโลโก้หน้าแรก
 │   ├── guards.js           กันลาก/คลิกขวารูป และปรับขนาด hero ให้พอดีจอ
@@ -59,7 +58,6 @@ npm run dev      # เปิด http://localhost:3000
 
 | สิ่งที่ต้องการแก้ | ไฟล์ |
 | --- | --- |
-| วัน-เวลาปิดรับสมัคร | `js/countdown.js` (ตัวแปร `deadline`) |
 | ข้อความ รางวัล กติกา Q&A | `index.html` |
 | สี/ธีม | `css/02-base.css` (`:root`) และ `css/06-theme.css` |
 | ลิงก์สมัคร/ทดลองเล่น | `index.html` (ส่วน `#reg`) |
