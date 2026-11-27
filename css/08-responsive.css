@@ -70,3 +70,8 @@ body.is-home .hero-in .title .l{font-size:min(clamp(3rem,7.8vw,8.4rem),11.5vh)}
   .nav button[data-t=reg]::after{display:none}
   .nav button[data-t=reg] .ci{transform:none}
 }
+
+/* การ์ดสมัครถูกล็อก: กดไม่ได้ ไม่มีเอฟเฟกต์เมาส์ชี้ */
+.rcard.locked{pointer-events:none;cursor:not-allowed;transform:none!important;filter:grayscale(1) brightness(.6)!important;box-shadow:none!important}
+.rcard.locked .rc-img{animation:none!important}
+.rcard.locked>b{background:rgba(30,34,48,.92);color:#c9cfdd;border-color:rgba(255,255,255,.18)}
