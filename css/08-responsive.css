@@ -75,3 +75,7 @@ body.is-home .hero-in .title .l{font-size:min(clamp(3rem,7.8vw,8.4rem),11.5vh)}
 .rcard.locked{pointer-events:none;cursor:not-allowed;transform:none!important;filter:grayscale(1) brightness(.6)!important;box-shadow:none!important}
 .rcard.locked .rc-img{animation:none!important}
 .rcard.locked>b{background:rgba(30,34,48,.92);color:#c9cfdd;border-color:rgba(255,255,255,.18)}
+
+/* ข้อความเชิญชมการแข่งขัน (แทนกล่องนับถอยหลังเดิม) */
+.hero-in>.invite{width:min(100%,760px);margin:min(28px,3vh) 0 0;padding:14px 22px;background:#fff;color:#0a0f24;border:3px solid var(--edge);border-radius:6px;box-shadow:6px 6px 0 var(--edge);font-size:clamp(1rem,1.9vw,1.45rem);font-weight:600;line-height:1.55;text-align:left}
+@media(max-width:600px){.hero-in>.invite{padding:10px 14px;font-size:.95rem;box-shadow:4px 4px 0 var(--edge)}}
